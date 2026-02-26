@@ -1,11 +1,11 @@
-# 🎓 ITI Examination System — End-to-End Data & Reporting Solution
+# End-to-End Data & Reporting Solution
 
 A complete examination management and analytical system developed as a graduation project at the **Information Technology Institute (ITI)**.  
 The solution covers the full data lifecycle starting from OLTP database design to Business Intelligence reporting using SSRS and Power BI.
 
 ---
 
-## 🚀 Project Overview
+##  Project Overview
 
 This system helps educational institutions manage examinations efficiently and analyze students’ performance using interactive dashboards and dynamic reports.
 
